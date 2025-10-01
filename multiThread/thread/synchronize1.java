@@ -8,7 +8,7 @@ class counter {
 
 }
 
-public class asyncronize1 {
+public class synchronize1 {
    public static void main(String[] args) throws InterruptedException {
       counter c = new counter();
 
